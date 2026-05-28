@@ -116,6 +116,7 @@ func performRuleEditPost(ctx *context.Context, owner *user_model.User, pcr *pack
 			ctx.ServerError("HasOwnerCleanupRuleForPackageType", err)
 			return
 		} else if has {
+			ctx.Flash.Error(ctx.Tr("packages.owner.settings.cleanuprules.type.already_exists"))
 			ctx.Data["Err_Type"] = true
 			ctx.HTML(http.StatusOK, template)
 			return
