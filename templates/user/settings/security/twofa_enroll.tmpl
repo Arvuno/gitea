@@ -3,8 +3,11 @@
 		<h4 class="ui top attached header">
 			{{ctx.Locale.Tr "settings.twofa_enroll"}}
 		</h4>
-		<div class="ui attached segment">
-			<p>{{ctx.Locale.Tr "settings.scan_this_image"}}</p>
+<div class="ui attached segment">
+		<div class="ui warning message">
+			<p>{{ctx.Locale.Tr "settings.twofa_enroll_recovery_warning"}}</p>
+		</div>
+		<p>{{ctx.Locale.Tr "settings.scan_this_image"}}</p>
 			<img src="{{.QrUri}}" alt="{{.TwofaSecret}}">
 			<p>{{ctx.Locale.Tr "settings.or_enter_secret" .TwofaSecret}}</p>
 			<p>{{ctx.Locale.Tr "settings.then_enter_passcode"}}</p>

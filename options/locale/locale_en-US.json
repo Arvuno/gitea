@@ -915,6 +915,7 @@
   "settings.then_enter_passcode": "And enter the passcode shown in the application:",
   "settings.passcode_invalid": "The passcode is incorrect. Try again.",
   "settings.twofa_enrolled": "Your account has been successfully enrolled. Store your single-use recovery key (%s) in a safe place, as it will not be shown again.",
+	"settings.twofa_enroll_recovery_warning": "Important: Save your recovery key now. It will only be shown once and cannot be recovered if lost.",
   "settings.twofa_failed_get_secret": "Failed to get secret.",
   "settings.webauthn_desc": "Security keys are hardware devices containing cryptographic keys. They can be used for two-factor authentication. Security keys must support the <a rel=\"noreferrer\" target=\"_blank\" href=\"%s\">WebAuthn Authenticator</a> standard.",
   "settings.webauthn_register_key": "Add Security Key",
