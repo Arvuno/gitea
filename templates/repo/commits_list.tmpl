@@ -62,7 +62,7 @@
 						{{end}}
 					</td>
 					{{if .Committer}}
-						<td class="tw-text-right">{{DateUtils.TimeSince .Committer.When}}</td>
+						<td class="tw-text-right">{{DateUtils.FullTime .Committer.When}}</td>
 					{{else}}
 						<td class="tw-text-right">{{DateUtils.TimeSince .Author.When}}</td>
 					{{end}}
